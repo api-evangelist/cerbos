@@ -72,10 +72,9 @@ Cerbos is an open-core, language-agnostic, scalable authorization platform that 
 
 Everything profiled for Cerbos is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cerbos/](https://apis.io/providers/cerbos/)** — or go straight to one of the APIs or properties below.
 
-### APIs (13)
+### APIs (12)
 
 - [Cerbos PDP gRPC API](https://apis.io/apis/cerbos/cerbos-pdp-grpc-api/) — The Cerbos PDP gRPC API exposes the cerbos.svc.v1.CerbosService and related management services on port 3593, with server reflection enabled. The gRPC…
-- [Cerbos AuthZEN API](https://apis.io/apis/cerbos/cerbos-authzen-api/) — Cerbos implements the OpenID AuthZEN authorization API specification, exposing standards-compliant single-evaluation, batch-evaluations, and well-known…
 - [Cerbos PDP Admin API](https://apis.io/apis/cerbos/cerbos-admin-api/) — The Cerbos Admin API provides management capabilities such as policy add/get/list, schema management, and audit log access on the running PDP. It is…
 - [Cerbos Hub API](https://apis.io/apis/cerbos/cerbos-hub-api/) — Cerbos Hub is the cloud-hosted Policy Administration Point (PAP) that manages policy authoring, versioning, validation, and distribution to Cerbos PDPs…
 - [Cerbos Synapse](https://apis.io/apis/cerbos/cerbos-synapse/) — Cerbos Synapse is the enrichment and orchestration component that fetches identity, resource, and relationship attributes from external systems and…
@@ -92,12 +91,6 @@ Everything profiled for Cerbos is published on APIs.io rather than in this repos
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/cerbos/](https://apis.io/graphqls/cerbos/cerbos-graphql/)
-
 #### Agent skills (1)
 
 Agent skills built on the API.
@@ -109,6 +102,24 @@ Agent skills built on the API.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Cerbos Agentic Access](https://apis.io/agentic-access/cerbos/cerbos-agentic-access/)
+
+#### JSON Schema (7)
+
+The data models the API reads and writes.
+
+- [AuthZenEvaluationRequest](https://apis.io/schemas/cerbos/cerbos-auth-zen-evaluation-request/)
+- [AuthZenEvaluationResponse](https://apis.io/schemas/cerbos/cerbos-auth-zen-evaluation-response/)
+- [CheckResourcesRequest](https://apis.io/schemas/cerbos/cerbos-check-resources-request/)
+- [CheckResourcesResponse](https://apis.io/schemas/cerbos/cerbos-check-resources-response/)
+- [PlanResourcesRequest](https://apis.io/schemas/cerbos/cerbos-plan-resources-request/)
+- [PlanResourcesResponse](https://apis.io/schemas/cerbos/cerbos-plan-resources-response/)
+- [ServerInfo](https://apis.io/schemas/cerbos/cerbos-server-info/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Cerbos Context](https://apis.io/jsonld/cerbos/cerbos-context/)
 
 #### Collections (9)
 
@@ -124,18 +135,27 @@ Postman and Open Collection request collections.
 - [Cerbos PDP REST Admin Audit Plan API](https://apis.io/collections/cerbos/open-cerbos-plan-api/)
 - [Cerbos PDP REST Admin Audit Server API](https://apis.io/collections/cerbos/open-cerbos-server-api/)
 
-#### Security (2)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Cerbos API Rules](https://apis.io/rules/cerbos/cerbos-rules/)
+
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Cerbos Authentication](https://apis.io/security/cerbos/cerbos-authentication/)
 - [Cerbos Domain Security](https://apis.io/security/cerbos/cerbos-domain-security/)
+- [Cerbos Trust Center](https://apis.io/security/cerbos/cerbos-trust-center/)
+- [Cerbos Vulnerability Disclosure](https://apis.io/security/cerbos/cerbos-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Cerbos Plans Pricing](https://apis.io/plans/cerbos/cerbos-plans-pricing/)
+- [Cerbos Price Estimates](https://apis.io/plans/cerbos/cerbos-price-estimates/)
 
 #### Rate limits (1)
 
@@ -158,24 +178,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://docs.cerbos.dev/cerbos/latest/quickstart)
 - [Pricing](https://www.cerbos.dev/pricing)
 - [Blog](https://www.cerbos.dev/blog)
+- [Compliance](https://www.cerbos.dev/legal)
 - [Terms of service](https://www.cerbos.dev/terms)
 - [Privacy policy](https://www.cerbos.dev/privacy)
 - [GitHub](https://github.com/cerbos)
 
 ## API Evangelist rating
 
-**Kin Score 42.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 52.0** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
-| Contract quality | 42.2 |
-| Contract governance | 0.0 |
-| Operational transparency | 36.8 |
+| Contract quality | 47.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 68.3 |
-| Access clarity | 18.4 |
+| Access clarity | 55.3 |
 
-**Agent readiness 22.8** — agent-aware
+**Agent readiness 22.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -200,6 +221,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
